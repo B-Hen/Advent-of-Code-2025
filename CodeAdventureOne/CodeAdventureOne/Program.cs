@@ -1,5 +1,5 @@
 ﻿//Read text from file
-string input = File.ReadAllText("text.txt");
+string input = File.ReadAllText("input.txt");
 
 //create list of string
 List<string> instructions = input.Split('\n').ToList();
